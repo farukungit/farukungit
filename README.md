@@ -1,13 +1,14 @@
-### Faruk Musa
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg">
+  <img alt="Faruk Musa" src="./assets/wave-dark.svg" width="100%">
+</picture>
 
-Computer Engineering MSc in Sakarya. Most of what I work on sits somewhere between hardware, math, and sensors:
+Computer Engineering MSc in Sakarya. Lately I've been building:
 
-- teaching a quadruped to tell what surface it's walking on from its own joints and IMU, even when its gait changes
-- turning standard laptop speakers and mics into a touchless ultrasonic hand radar (no camera)
-- fitting image-processing pipelines onto an Artix-7 FPGA in Verilog with zero DSP slices
-- formalizing modal, causal, and deontic logic in Lean 4, Z3, Clingo, and Alloy
-- searching for better linear error-correcting codes over finite fields with C++, CUDA, and SAT/MILP
+- gait-robust proprioceptive terrain sensing for quadrupeds
+- a camera-free ultrasonic hand radar using only a laptop speaker and mic
+- zero-DSP Verilog image accelerators on an Artix-7 FPGA
+- Lean 4, Z3, and Clingo formal models + a C++/CUDA finite-field code search
 
-Most of this code is still private while under review; older public repos are below.
-
-[LinkedIn](https://www.linkedin.com/in/faruk-0-musa) · [eng.farukmusa@gmail.com](mailto:eng.farukmusa@gmail.com)
+<sub>Most research code stays private during review · [LinkedIn](https://www.linkedin.com/in/faruk-0-musa) · [eng.farukmusa@gmail.com](mailto:eng.farukmusa@gmail.com)</sub>
